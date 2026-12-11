@@ -20,7 +20,7 @@
     "@opencloud-eu/design-system": "^8.2.2",
     "@opencloud-eu/eslint-config": "^8.2.2",
     "@opencloud-eu/extension-sdk": "^8.2.2",
-    "@opencloud-eu/prettier-config": "^8.2.2",
+    "@opencloud-eu/prettier-config": "^9.0.0",
     "@opencloud-eu/tsconfig": "^8.2.2",
     "@opencloud-eu/web-client": "^8.2.2",
     "@opencloud-eu/web-pkg": "^8.2.2",
