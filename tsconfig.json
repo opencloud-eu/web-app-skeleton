@@ -1,6 +1,6 @@
 {
   "extends": "@opencloud-eu/tsconfig",
   "compilerOptions": {
-    "types": ["vite/client", "vitest/globals"]
+    "types": ["vite/client", "vitest/globals", "@opencloud-eu/extension-sdk/l10n"]
   }
 }
