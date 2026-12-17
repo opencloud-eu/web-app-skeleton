@@ -4,6 +4,7 @@ import '@opencloud-eu/extension-sdk/tailwind.css'
 import { RouteRecordRaw } from 'vue-router'
 import { computed } from 'vue'
 import { useGettext } from 'vue3-gettext'
+import translations from 'virtual:l10n'
 
 export default defineWebApplication({
   setup() {
@@ -50,7 +51,8 @@ export default defineWebApplication({
     return {
       appInfo,
       routes,
-      extensions
+      extensions,
+      translations
     }
   }
 })
